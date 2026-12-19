@@ -1,0 +1,5 @@
+-r Pensieve-PPO/src/requirements.txt
+-r online/requirements.txt
+pandas>=1.5
+scikit-learn>=1.2
+sympy>=1.11
